@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main id="main-form">
+      <form id="contact-form" class="contact-form">
+        <h2>Contact Us</h2>
+
+        <div class="form-container">
+          <label for="first_name">First Name</label>
+          <input type="text" id="first_name" placeholder="Enter your first name"/>
+          <div class="error-message" id="first-name-error"></div>
+        </div>
+
+        <div class="form-container">
+          <label for="last_name">Last Name</label>
+          <input type="text" id="last_name" placeholder="Enter your last name" />
+          <div class="error-message" id="last-name-error"></div>
+        </div>
+
+        <div class="form-container">
+          <label for="phone">Mobile No</label>
+          <input type="text" id="phone" placeholder="Enter your mobile no" />
+          <div class="error-message" id="phone-error"></div>
+        </div>
+
+        <div class="form-container">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Enter your email"/>
+          <div class="error-message" id="email-error"></div>
+        </div>
+
+        <div class="form-container">
+          <label for="message">Message</label>
+          <textarea id="message" placeholder="Write your message"></textarea>
+          <div class="error-message" id="message-error"></div>
+        </div>
+
+        <button type="submit" class="btn-submit">Submit</button>
+        <button type="reset" class="btn-reset">Reset</button>
+      </form>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
